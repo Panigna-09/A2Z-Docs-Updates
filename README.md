@@ -1,15 +1,26 @@
-# A2Z Docs — Official Android updates
+# Docnivo — Official Android downloads (formerly A2Z Docs)
 
-This repository distributes signed APK releases of A2Z Docs, an offline document reader for Android. Application source code is not hosted here.
+Docnivo is an Android document reader for PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), ODT and ZIP files. This repository distributes official signed APK releases; the application source code remains private.
 
-## Download
+## Download Docnivo
 
-Visit [Releases](https://github.com/Panigna-09/A2Z-Docs-Updates/releases/latest) and download `A2Z-Docs.apk` from the latest stable release when available. No ZIP extraction is required.
+Visit [Releases](https://github.com/Panigna-09/A2Z-Docs-Updates/releases/latest) and download `A2Z-Docs.apk` from the latest stable release. The APK and release may still use the former A2Z Docs name. No ZIP extraction is required.
+
+## Features
+
+- Document library and recent files
+- Single-page and continuous reading modes in supported viewers
+- Document scanning, image-to-PDF conversion and PDF merging
+- Light and dark themes
 
 ## In-app updates
 
-In A2Z Docs, go to **Settings → Version & Updates → Check for updates → Download update → Install update**. Android requires installation confirmation and may ask permission to install from A2Z Docs. The app verifies the package name, newer version and signing certificate before installation.
+Use the app's update option to check for and install updates. Android requires installation confirmation and may ask permission to install from the app. The app verifies the package name, newer version and signing certificate before installation.
 
 If you are migrating from an older debug-signed installation, export your Private Vault documents and back up app data before uninstalling anything. Do not uninstall before confirming your backup.
 
-Only official signed releases are distributed here. The initial stable APK will appear after the permanent signing and publishing configuration is completed.
+## Developer
+
+Developed by [Panigna Chowdary](https://github.com/Panigna-09).
+
+Only official signed releases are distributed here.
